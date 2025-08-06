@@ -1,0 +1,8 @@
+div{
+background-color: red;
+width: 500px;
+height: 200px;
+}
+div:hover{
+    background-color: blue;
+}

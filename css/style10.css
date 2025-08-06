@@ -1,0 +1,52 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #333;
+  padding: 10px 20px;
+  color: white;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.menu-hamburguer {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* Quando a tela for pequena */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none; /* Esconde os links */
+  }
+
+  .menu-hamburguer {
+    display: block; /* Mostra o hambúrguer */
+  }
+}
